@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Улица Яблочкова — Астрахань</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preload" href="fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Логотип" class="logo-light">
+                <img src="images/logo_dark_theme.png" alt="Логотип" class="logo-dark">
+            </div>
+            <div class="header-right">
+                <label class="theme-switch">
+                    <input type="checkbox" id="themeCheckbox">
+                    <span class="slider"></span>
+                </label>
+                <button class="burger" id="burgerBtn">☰</button>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#history">История</a></li>
+                    <li><a href="#infrastructure">Инфраструктура</a></li>
+                    <li><a href="#architecture">Архитектура</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Связь</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <main>
+       <section class="hero" id="hero">
+            <div class="hero-image-wrapper">
+                <img src="images/yablochkova_main.png" alt="Улица Яблочкова">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <a href="#history" class="btn hero-btn">Узнать историю</a>
+            </div>
+        </section>
+
+        <section class="description-section fade-on-scroll">
+            <div class="container">
+                <p class="street-description">
+                    Эта улица в восточной части Ленинского района – одна из основных магистралей этой части Астрахани. 
+                    И называлась она так не всегда. Я пишу об улице Яблочкова. Проходит она с севера на юг, от моста 
+                    через Прямую Болду к Вокзальной площади и улице Победы. Её протяжённость не более трёх километров.
+                </p>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll" id="history">
+            <div class="container">
+                <h2 class="section-title">Историческое название</h2>
+                <div class="history-card">
+                    <div class="history-image">
+                        <img src="images/tomas_edison_pfp.png" alt="Томас Эдисон">
+                        <p class="image-caption">Томас Эдисон</p>
+                    </div>
+                    <div class="history-text">
+                        <p class="history-description">
+                            Улица получила историческое название с момента появления в Астрахани, в 1926 году. 
+                            Улица Эдисона названа была в честь американского изобретателя, подарившего миру 
+                            фонограф и электрическую лампу накаливания.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll">
+            <div class="container">
+                <h2 class="section-title">Современное название</h2>
+                <div class="history-card">
+                    <div class="history-image">
+                        <img src="images/yablochkov_pfp.png" alt="Павел Яблочков">
+                        <p class="image-caption">Яблочков П.Н.</p>
+                    </div>
+                    <div class="history-text">
+                        <p class="history-description">
+                            Однако в конце сороковых годов 20 века иметь такую улицу в СССР стало неправильно. 
+                            И улицу Эдисона переименовали в улицу Яблочкова - в честь выдающегося ученого и изобретателя 
+                            Павла Николаевича Яблочкова, который в 1876 году изобрёл дуговую лампу. Кстати, гораздо раньше, 
+                            чем его американский коллега.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll" id="infrastructure">
+            <div class="container">
+                <h2 class="section-title">Инфраструктура</h2>
+                <div class="infrastructure-grid">
+                    <div class="infra-card">
+                        <div class="infra-image"><img src="images/school_img.png" alt="Школа №4"></div>
+                        <div class="infra-text">
+                            <h3>Средняя общеобразовательная школа № 4</h3>
+                            <p>одно из старейших учебных заведений города, основанное в 1932 году, за почти вековую историю учреждение выпустило множество известных выпускников, включая учителей, врачей, артистов и общественных деятелей.</p>
+                        </div>
+                    </div>
+                    <div class="infra-card">
+                        <div class="infra-image"><img src="images/additional_education_center_img.png" alt="Центр дополнительного образования №2"></div>
+                        <div class="infra-text">
+                            <h3>Центр дополнительного образования № 2</h3>
+                            <p>многопрофильное учреждение дополнительного образования детей в Астрахани. Предлагает образовательные, культурно-досуговые, информационно-методические услуги, а также социально-психологическую адаптацию обучающихся.</p>
+                        </div>
+                    </div>
+                    <div class="infra-card">
+                        <div class="infra-image"><img src="images/technical_school_img.png" alt="Астраханский кооперативный техникум"></div>
+                        <div class="infra-text">
+                            <h3>Астраханский кооперативный техникум экономики и права</h3>
+                            <p>среднее профессиональное учебное заведение, которое готовит специалистов для работы в кооперативной сфере, торговле, экономике и юриспруденции.</p>
+                        </div>
+                    </div>
+                    <div class="infra-card">
+                        <div class="infra-image"><img src="images/hyper_lenta_img.png" alt="Гипер Лента"></div>
+                        <div class="infra-text">
+                            <h3>Гипер Лента</h3>
+                            <p>гипермаркет, в котором представлены пищевые продукты и непродовольственные товары различных категорий. В ассортименте есть изделия региональных и местных производителей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll" id="architecture">
+            <div class="container">
+                <h2 class="section-title">Архитектура и достопримечательности</h2>
+                <div class="architecture-item">
+                    <h3 class="architecture-title">Православный храм в честь Святителя Алексия Московского</h3>
+                    <div class="architecture-content">
+                        <div class="architecture-image"><img src="images/сhurch_img.png" alt="Храм Святителя Алексия Московского"></div>
+                        <div class="architecture-text">
+                            <p>одна из действующих культурных площадок, где проводят различные мероприятия. Для туристов храм может быть интересен как памятник строительного искусства и традиционной культуры, а также как пункт экскурсионной программы. В храме можно провести панихиду по усопшим, заказать поминальную службу или литургию за упокой. Также здесь можно получить информацию о ближайших церквях и храмах, организовать панихиду на кладбище.</p>
+                            <div class="architecture-contacts">
+                                <p>Адрес: улица Яблочкова, 7а, 2-й этаж</p>
+                                <p>Режим работы: ежедневно с 07:30 до 19:00</p>
+                                <p>Контакты: +7 (8512) 66-77-71</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="architecture-item">
+                    <div class="architecture-content">
+                        <div class="architecture-image"><img src="images/monument_to_zdorovtsev_img.png" alt="Памятник С.И. Здоровцеву"></div>
+                        <div class="architecture-text">
+                            <h3 class="architecture-subtitle">Памятник С.И. Здоровцеву</h3>
+                            <p>Герой Советского Союза, командир звена 158-го истребительного авиационного полка, младший лейтенант. 28 июня 1941 года в воздушном бою с тремя вражескими бомбардировщиками он таранным ударом сбил самолёт противника, сохранив при этом свой.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="architecture-item">
+                    <div class="architecture-content">
+                        <div class="architecture-text">
+                            <h3 class="architecture-subtitle">Парк ЦДО № 2</h3>
+                            <p>это парк культуры и отдыха, на территории которого есть сквер и лесопарк. Некоторые объекты, расположенные на территории парка: мусорная площадка, поликлиника №5, газорегуляторный пункт.</p>
+                        </div>
+                        <div class="architecture-image"><img src="images/park_img.png" alt="Парк ЦДО №2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll" id="reviews">
+            <div class="container">
+                <h2 class="section-title">Отзывы</h2>
+                <div class="slider-container">
+                    <div class="slide active">
+                        <div class="review-card">
+                            <div class="review-quote">“</div>
+                            <p class="review-text">Очень красивая улица! Люблю здесь гулять, особенно весной. Архитектура радует глаз, а храм просто великолепен.</p>
+                            <div class="review-author-wrapper">
+                                <h4 class="review-author">Анна</h4>
+                                <span class="review-location">жительница улицы</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="review-card">
+                            <div class="review-quote">“</div>
+                            <p class="review-text">Много интересных мест. Школа отличная, техникум хороший. Всё, что нужно для комфортной жизни, есть рядом.</p>
+                            <div class="review-author-wrapper">
+                                <h4 class="review-author">Максим</h4>
+                                <span class="review-location">житель района</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="review-card">
+                            <div class="review-quote">“</div>
+                            <p class="review-text">Отличный парк для прогулок с детьми. Чисто, ухоженно, есть лавочки. Рекомендую всем семьям!</p>
+                            <div class="review-author-wrapper">
+                                <h4 class="review-author">Ирина</h4>
+                                <span class="review-location">мама двоих детей</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="review-card">
+                            <div class="review-quote">“</div>
+                            <p class="review-text">Понравилась архитектура и атмосфера. Интересно узнать историю улицы и почему её переименовали.</p>
+                            <div class="review-author-wrapper">
+                                <h4 class="review-author">Сергей</h4>
+                                <span class="review-location">турист</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="prevBtn" class="slider-btn">&lt;</button>
+                    <button id="nextBtn" class="slider-btn">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-on-scroll" id="contacts">
+            <div class="container">
+                <h2 class="section-title">Связь</h2>
+                <div class="contacts-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" placeholder="Иван Иванов">
+                            <div class="error" id="nameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="ivan@example.ru">
+                            <div class="error" id="emailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон (необязательно)</label>
+                            <input type="tel" id="phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Тема обращения</label>
+                            <select id="subject">
+                                <option value="question">Задать вопрос</option>
+                                <option value="suggestion">Предложение</option>
+                                <option value="excursion">Запись на экскурсию</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" rows="4" placeholder="Ваше сообщение..."></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn">Отправить сообщение</button>
+                        <div id="formStatus"></div>
+                    </form>
+                    <div class="map-container">
+                        <div id="map" style="width:100%; height:350px;"></div>
+                        <div class="map-info">
+                            <p>📍 г. Астрахань, ул. Яблочкова (от моста через Прямую Болду до Вокзальной площади)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Ленинский район города Астрахани</h4>
+                    <div class="footer-contacts">
+                        <p>📍 Адрес: ул. Яблочкова, д. 10, Астрахань, 414000</p>
+                        <p>📞 Телефон: +7 (8512) 12-345-67</p>
+                        <p>✉️ Email: info@lenrad-ast.ru</p>
+                        <p>🌐 Соцсети: <a href="#">ВКонтакте</a> | <a href="#">Telegram</a></p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Полезные ссылки</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Официальный портал Астрахани</a></li>
+                        <li><a href="#">Госуслуги</a></li>
+                        <li><a href="#">Новости района</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Разработка и поддержка сайта</h4>
+                    <p>Администрация Ленинского района</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Администрация Ленинского района. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+</body>
+</html>
